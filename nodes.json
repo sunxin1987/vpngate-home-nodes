@@ -1,125 +1,125 @@
 {
- "updated": "2026-12-01 16:00 UTC",
+ "updated": "2026-12-02 15:06 UTC",
  "nodes": [
   {
    "file": "JP-01.ovpn",
    "country": "JP",
-   "ip": "153.232.30.226",
-   "isp": "NTT Communications Corporation",
+   "ip": "115.179.206.241",
+   "isp": "ARTERIA Networks Corporation",
    "proxy_flag": false,
-   "speed_mbps": 91,
-   "sessions": 88,
-   "score": 1541774
+   "speed_mbps": 500,
+   "sessions": 170,
+   "score": 1395805
   },
   {
    "file": "JP-02.ovpn",
    "country": "JP",
-   "ip": "122.23.188.196",
-   "isp": "NTT Communications Corporation",
+   "ip": "113.156.114.85",
+   "isp": "DION (KDDI CORPORATION)",
    "proxy_flag": false,
-   "speed_mbps": 89,
-   "sessions": 68,
-   "score": 1487413
+   "speed_mbps": 772,
+   "sessions": 62,
+   "score": 665867
   },
   {
    "file": "JP-03.ovpn",
    "country": "JP",
-   "ip": "131.129.254.126",
-   "isp": "ASAHI Net, Inc.",
+   "ip": "217.178.129.179",
+   "isp": "Internet Multifeed CO.",
    "proxy_flag": false,
-   "speed_mbps": 73,
-   "sessions": 75,
-   "score": 1477636
+   "speed_mbps": 330,
+   "sessions": 34,
+   "score": 612584
   },
   {
    "file": "JP-04.ovpn",
    "country": "JP",
-   "ip": "133.218.189.167",
-   "isp": "Internet Initiative Japan Inc.",
-   "proxy_flag": false,
-   "speed_mbps": 107,
-   "sessions": 57,
-   "score": 1075504
+   "ip": "113.153.88.108",
+   "isp": "DION (KDDI CORPORATION)",
+   "proxy_flag": true,
+   "speed_mbps": 60,
+   "sessions": 97,
+   "score": 1531985
   },
   {
    "file": "JP-05.ovpn",
    "country": "JP",
-   "ip": "180.198.9.159",
-   "isp": "Chubu Telecommunications Company, Inc.",
-   "proxy_flag": false,
-   "speed_mbps": 806,
-   "sessions": 51,
-   "score": 1032807
+   "ip": "106.168.67.207",
+   "isp": "Kddi Corporation",
+   "proxy_flag": true,
+   "speed_mbps": 278,
+   "sessions": 77,
+   "score": 1520715
   },
   {
    "file": "JP-06.ovpn",
    "country": "JP",
-   "ip": "113.145.220.179",
-   "isp": "Kddi Corporation",
-   "proxy_flag": false,
-   "speed_mbps": 75,
-   "sessions": 1,
-   "score": 1022256
+   "ip": "183.86.87.204",
+   "isp": "TOKAI Communications Corporation",
+   "proxy_flag": true,
+   "speed_mbps": 357,
+   "sessions": 26,
+   "score": 1512181
   },
   {
    "file": "KR-01.ovpn",
    "country": "KR",
-   "ip": "59.187.245.190",
-   "isp": "LG DACOM Corporation",
+   "ip": "121.145.186.119",
+   "isp": "Korea Telecom",
    "proxy_flag": false,
-   "speed_mbps": 11,
-   "sessions": 85,
-   "score": 1121209
+   "speed_mbps": 83,
+   "sessions": 5,
+   "score": 910293
   },
   {
    "file": "KR-02.ovpn",
    "country": "KR",
-   "ip": "14.39.10.240",
+   "ip": "210.99.93.170",
    "isp": "Korea Telecom",
    "proxy_flag": false,
-   "speed_mbps": 554,
-   "sessions": 43,
-   "score": 1059815
+   "speed_mbps": 143,
+   "sessions": 26,
+   "score": 596726
   },
   {
    "file": "KR-03.ovpn",
    "country": "KR",
-   "ip": "59.13.215.199",
+   "ip": "183.98.239.102",
    "isp": "Korea Telecom",
    "proxy_flag": false,
-   "speed_mbps": 558,
-   "sessions": 43,
-   "score": 1025744
+   "speed_mbps": 280,
+   "sessions": 15,
+   "score": 581595
   },
   {
    "file": "KR-04.ovpn",
    "country": "KR",
-   "ip": "119.193.158.20",
+   "ip": "121.136.99.46",
    "isp": "Korea Telecom",
    "proxy_flag": false,
-   "speed_mbps": 187,
-   "sessions": 1,
-   "score": 973505
+   "speed_mbps": 186,
+   "sessions": 13,
+   "score": 557904
   },
   {
    "file": "KR-05.ovpn",
    "country": "KR",
-   "ip": "211.198.66.31",
+   "ip": "175.198.234.16",
    "isp": "Korea Telecom",
-   "proxy_flag": false,
-   "speed_mbps": 56,
-   "sessions": 18,
-   "score": 954636
+   "proxy_flag": true,
+   "speed_mbps": 32,
+   "sessions": 85,
+   "score": 1483353
   },
   {
    "file": "KR-06.ovpn",
    "country": "KR",
-   "ip": "14.51.78.110",
+   "ip": "59.7.27.174",
    "isp": "Korea Telecom",
-   "proxy_flag": false,
-   "speed_mbps": 108,
-   "sessions": 2,
-   "score": 885172
+   "proxy_flag": true,
+   "speed_mbps": 35,
+   "sessions": 47,
+   "score": 1429138
   }
  ]
 }
