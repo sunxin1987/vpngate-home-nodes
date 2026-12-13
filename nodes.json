@@ -1,125 +1,125 @@
 {
- "updated": "2026-12-12 14:45 UTC",
+ "updated": "2026-12-13 05:57 UTC",
  "nodes": [
   {
    "file": "JP-01.ovpn",
    "country": "JP",
-   "ip": "124.44.223.192",
-   "isp": "NTT-ME Corporation",
+   "ip": "115.179.206.241",
+   "isp": "ARTERIA Networks Corporation",
    "proxy_flag": false,
-   "speed_mbps": 201,
-   "sessions": 18,
-   "score": 1524773
+   "speed_mbps": 866,
+   "sessions": 131,
+   "score": 1440301
   },
   {
    "file": "JP-02.ovpn",
    "country": "JP",
-   "ip": "115.37.172.34",
-   "isp": "Chubu Telecommunications Company, Inc.",
+   "ip": "60.41.173.64",
+   "isp": "NTT Communications Corporation",
    "proxy_flag": false,
-   "speed_mbps": 847,
-   "sessions": 12,
-   "score": 654465
+   "speed_mbps": 75,
+   "sessions": 63,
+   "score": 1340902
   },
   {
    "file": "JP-03.ovpn",
    "country": "JP",
-   "ip": "112.68.215.53",
-   "isp": "OPTAGE Inc.",
+   "ip": "122.132.29.168",
+   "isp": "NEC BIGLOBE Ltd.",
    "proxy_flag": false,
-   "speed_mbps": 78,
-   "sessions": 47,
-   "score": 647772
+   "speed_mbps": 182,
+   "sessions": 38,
+   "score": 926788
   },
   {
    "file": "JP-04.ovpn",
    "country": "JP",
-   "ip": "60.96.190.4",
-   "isp": "SoftBank Corp.",
+   "ip": "59.135.173.211",
+   "isp": "DION (KDDI CORPORATION)",
    "proxy_flag": false,
-   "speed_mbps": 89,
-   "sessions": 5,
-   "score": 608205
+   "speed_mbps": 102,
+   "sessions": 64,
+   "score": 775383
   },
   {
    "file": "JP-05.ovpn",
    "country": "JP",
-   "ip": "126.63.162.182",
+   "ip": "126.84.231.206",
    "isp": "SoftBank Corp.",
    "proxy_flag": false,
-   "speed_mbps": 695,
-   "sessions": 14,
-   "score": 485216
+   "speed_mbps": 94,
+   "sessions": 28,
+   "score": 771797
   },
   {
    "file": "JP-06.ovpn",
    "country": "JP",
-   "ip": "59.146.230.161",
-   "isp": "Sony Network Communications Inc",
+   "ip": "153.217.160.85",
+   "isp": "NTT Communications Corporation",
    "proxy_flag": false,
-   "speed_mbps": 83,
-   "sessions": 9,
-   "score": 369447
+   "speed_mbps": 469,
+   "sessions": 45,
+   "score": 726562
   },
   {
    "file": "KR-01.ovpn",
+   "country": "KR",
+   "ip": "220.79.36.170",
+   "isp": "Korea Telecom",
+   "proxy_flag": false,
+   "speed_mbps": 26,
+   "sessions": 46,
+   "score": 1017314
+  },
+  {
+   "file": "KR-02.ovpn",
+   "country": "KR",
+   "ip": "118.43.1.166",
+   "isp": "Korea Telecom",
+   "proxy_flag": false,
+   "speed_mbps": 282,
+   "sessions": 36,
+   "score": 859814
+  },
+  {
+   "file": "KR-03.ovpn",
+   "country": "KR",
+   "ip": "123.254.66.179",
+   "isp": "LG HelloVision Corp.",
+   "proxy_flag": false,
+   "speed_mbps": 587,
+   "sessions": 79,
+   "score": 796928
+  },
+  {
+   "file": "KR-04.ovpn",
    "country": "KR",
    "ip": "112.160.2.37",
    "isp": "Korea Telecom",
    "proxy_flag": false,
    "speed_mbps": 79,
-   "sessions": 29,
-   "score": 691563
-  },
-  {
-   "file": "KR-02.ovpn",
-   "country": "KR",
-   "ip": "121.140.53.104",
-   "isp": "Korea Telecom",
-   "proxy_flag": false,
-   "speed_mbps": 452,
-   "sessions": 14,
-   "score": 660830
-  },
-  {
-   "file": "KR-03.ovpn",
-   "country": "KR",
-   "ip": "59.2.144.196",
-   "isp": "Korea Telecom",
-   "proxy_flag": false,
-   "speed_mbps": 206,
-   "sessions": 24,
-   "score": 654861
-  },
-  {
-   "file": "KR-04.ovpn",
-   "country": "KR",
-   "ip": "175.193.59.145",
-   "isp": "Korea Telecom",
-   "proxy_flag": false,
-   "speed_mbps": 94,
-   "sessions": 12,
-   "score": 593679
+   "sessions": 21,
+   "score": 746366
   },
   {
    "file": "KR-05.ovpn",
    "country": "KR",
-   "ip": "211.198.58.235",
+   "ip": "169.214.165.44",
    "isp": "Korea Telecom",
    "proxy_flag": false,
-   "speed_mbps": 79,
-   "sessions": 7,
-   "score": 564821
+   "speed_mbps": 348,
+   "sessions": 45,
+   "score": 609741
   },
   {
    "file": "KR-06.ovpn",
    "country": "KR",
-   "ip": "114.206.44.90",
-   "isp": "SK Broadband Co Ltd",
+   "ip": "125.129.118.170",
+   "isp": "Korea Telecom",
    "proxy_flag": false,
-   "speed_mbps": 448,
-   "sessions": 20,
-   "score": 557276
+   "speed_mbps": 467,
+   "sessions": 42,
+   "score": 576913
   }
  ]
 }
