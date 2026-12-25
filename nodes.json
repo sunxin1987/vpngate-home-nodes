@@ -1,15 +1,15 @@
 {
- "updated": "2026-12-25 10:26 UTC",
+ "updated": "2026-12-25 18:42 UTC",
  "nodes": [
   {
    "file": "JP-01.ovpn",
    "country": "JP",
-   "ip": "60.103.48.50",
+   "ip": "60.100.251.136",
    "isp": "SoftBank Corp.",
    "proxy_flag": false,
-   "speed_mbps": 334,
-   "sessions": 93,
-   "score": 1431133
+   "speed_mbps": 148,
+   "sessions": 9,
+   "score": 1376035
   },
   {
    "file": "JP-02.ovpn",
@@ -17,49 +17,49 @@
    "ip": "115.179.206.241",
    "isp": "ARTERIA Networks Corporation",
    "proxy_flag": false,
-   "speed_mbps": 146,
-   "sessions": 202,
-   "score": 1351243
+   "speed_mbps": 577,
+   "sessions": 208,
+   "score": 1347677
   },
   {
    "file": "JP-03.ovpn",
    "country": "JP",
-   "ip": "120.75.49.162",
-   "isp": "Sony Network Communications Inc",
+   "ip": "153.232.236.192",
+   "isp": "NTT Communications Corporation",
    "proxy_flag": false,
-   "speed_mbps": 35,
-   "sessions": 30,
-   "score": 698199
+   "speed_mbps": 332,
+   "sessions": 48,
+   "score": 1312529
   },
   {
    "file": "JP-04.ovpn",
    "country": "JP",
-   "ip": "210.148.238.80",
-   "isp": "Internet Initiative Japan Inc.",
+   "ip": "121.105.92.136",
+   "isp": "DION (KDDI CORPORATION)",
    "proxy_flag": false,
-   "speed_mbps": 82,
-   "sessions": 42,
-   "score": 655821
+   "speed_mbps": 85,
+   "sessions": 58,
+   "score": 985707
   },
   {
    "file": "JP-05.ovpn",
    "country": "JP",
-   "ip": "220.153.201.3",
-   "isp": "Kintetsu Cable Network Co., Ltd.",
+   "ip": "125.30.15.69",
+   "isp": "Internet Initiative Japan Inc.",
    "proxy_flag": false,
-   "speed_mbps": 91,
-   "sessions": 26,
-   "score": 651422
+   "speed_mbps": 60,
+   "sessions": 5,
+   "score": 734238
   },
   {
    "file": "JP-06.ovpn",
    "country": "JP",
-   "ip": "126.208.112.98",
-   "isp": "SoftBank Corp.",
+   "ip": "153.212.138.119",
+   "isp": "NTT Communications Corporation",
    "proxy_flag": false,
-   "speed_mbps": 554,
-   "sessions": 27,
-   "score": 631285
+   "speed_mbps": 150,
+   "sessions": 50,
+   "score": 675889
   },
   {
    "file": "KR-01.ovpn",
@@ -67,59 +67,59 @@
    "ip": "121.172.192.131",
    "isp": "Korea Telecom",
    "proxy_flag": false,
-   "speed_mbps": 49,
-   "sessions": 78,
-   "score": 1395858
+   "speed_mbps": 73,
+   "sessions": 77,
+   "score": 1403345
   },
   {
    "file": "KR-02.ovpn",
    "country": "KR",
-   "ip": "211.246.150.128",
-   "isp": "Seokyung Cable Television Co.. Ltd.",
+   "ip": "118.221.0.158",
+   "isp": "SK Broadband Co Ltd",
    "proxy_flag": false,
-   "speed_mbps": 115,
-   "sessions": 78,
-   "score": 1287639
+   "speed_mbps": 81,
+   "sessions": 1,
+   "score": 938233
   },
   {
    "file": "KR-03.ovpn",
    "country": "KR",
-   "ip": "61.80.125.172",
-   "isp": "Korea Telecom",
+   "ip": "27.119.235.82",
+   "isp": "SK Broadband Co Ltd",
    "proxy_flag": false,
-   "speed_mbps": 35,
-   "sessions": 53,
-   "score": 1172955
+   "speed_mbps": 87,
+   "sessions": 40,
+   "score": 660417
   },
   {
    "file": "KR-04.ovpn",
    "country": "KR",
-   "ip": "14.39.164.134",
+   "ip": "211.219.88.246",
    "isp": "Korea Telecom",
    "proxy_flag": false,
-   "speed_mbps": 83,
-   "sessions": 12,
-   "score": 1119496
+   "speed_mbps": 469,
+   "sessions": 21,
+   "score": 660277
   },
   {
    "file": "KR-05.ovpn",
    "country": "KR",
-   "ip": "58.235.123.214",
-   "isp": "SK Broadband Co Ltd",
+   "ip": "222.103.62.241",
+   "isp": "Korea Telecom",
    "proxy_flag": false,
-   "speed_mbps": 375,
-   "sessions": 41,
-   "score": 1109690
+   "speed_mbps": 78,
+   "sessions": 22,
+   "score": 590171
   },
   {
    "file": "KR-06.ovpn",
    "country": "KR",
-   "ip": "222.120.102.40",
+   "ip": "59.17.75.10",
    "isp": "Korea Telecom",
    "proxy_flag": false,
-   "speed_mbps": 430,
-   "sessions": 70,
-   "score": 940337
+   "speed_mbps": 82,
+   "sessions": 35,
+   "score": 572982
   }
  ]
 }
