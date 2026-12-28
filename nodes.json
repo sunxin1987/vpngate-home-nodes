@@ -1,125 +1,125 @@
 {
- "updated": "2026-12-27 19:44 UTC",
+ "updated": "2026-12-28 01:03 UTC",
  "nodes": [
   {
    "file": "JP-01.ovpn",
    "country": "JP",
-   "ip": "106.153.16.152",
+   "ip": "14.14.148.93",
    "isp": "",
    "proxy_flag": null,
-   "speed_mbps": 87,
-   "sessions": 85,
-   "score": 1585242
+   "speed_mbps": 82,
+   "sessions": 29,
+   "score": 1522263
   },
   {
    "file": "JP-02.ovpn",
    "country": "JP",
-   "ip": "219.104.84.18",
+   "ip": "103.152.178.63",
    "isp": "",
    "proxy_flag": null,
-   "speed_mbps": 302,
-   "sessions": 88,
-   "score": 1548466
+   "speed_mbps": 46,
+   "sessions": 106,
+   "score": 1468932
   },
   {
    "file": "JP-03.ovpn",
    "country": "JP",
-   "ip": "202.213.179.104",
+   "ip": "118.82.55.107",
    "isp": "",
    "proxy_flag": null,
-   "speed_mbps": 88,
-   "sessions": 59,
-   "score": 1542424
+   "speed_mbps": 123,
+   "sessions": 76,
+   "score": 1465626
   },
   {
    "file": "JP-04.ovpn",
    "country": "JP",
-   "ip": "106.168.67.207",
+   "ip": "115.179.206.241",
    "isp": "",
    "proxy_flag": null,
-   "speed_mbps": 223,
-   "sessions": 76,
-   "score": 1519999
+   "speed_mbps": 68,
+   "sessions": 159,
+   "score": 1379452
   },
   {
    "file": "JP-05.ovpn",
    "country": "JP",
-   "ip": "61.25.149.161",
+   "ip": "223.132.252.176",
    "isp": "",
    "proxy_flag": null,
-   "speed_mbps": 100,
-   "sessions": 53,
-   "score": 1509572
+   "speed_mbps": 190,
+   "sessions": 81,
+   "score": 1322879
   },
   {
    "file": "JP-06.ovpn",
    "country": "JP",
-   "ip": "133.218.25.217",
+   "ip": "111.111.20.245",
    "isp": "",
    "proxy_flag": null,
-   "speed_mbps": 576,
-   "sessions": 81,
-   "score": 1483587
+   "speed_mbps": 921,
+   "sessions": 92,
+   "score": 1095632
   },
   {
    "file": "KR-01.ovpn",
    "country": "KR",
-   "ip": "119.195.5.247",
+   "ip": "59.0.251.152",
    "isp": "",
    "proxy_flag": null,
-   "speed_mbps": 729,
-   "sessions": 76,
-   "score": 1498395
+   "speed_mbps": 413,
+   "sessions": 58,
+   "score": 1481307
   },
   {
    "file": "KR-02.ovpn",
    "country": "KR",
-   "ip": "61.73.152.142",
+   "ip": "221.165.229.38",
    "isp": "",
    "proxy_flag": null,
-   "speed_mbps": 598,
-   "sessions": 71,
-   "score": 1452902
+   "speed_mbps": 364,
+   "sessions": 88,
+   "score": 1480048
   },
   {
    "file": "KR-03.ovpn",
    "country": "KR",
-   "ip": "183.109.115.54",
+   "ip": "119.196.23.11",
    "isp": "",
    "proxy_flag": null,
-   "speed_mbps": 37,
-   "sessions": 42,
-   "score": 1430647
+   "speed_mbps": 66,
+   "sessions": 83,
+   "score": 1454315
   },
   {
    "file": "KR-04.ovpn",
    "country": "KR",
-   "ip": "14.39.164.134",
+   "ip": "1.240.231.217",
    "isp": "",
    "proxy_flag": null,
-   "speed_mbps": 93,
-   "sessions": 35,
-   "score": 1405287
+   "speed_mbps": 369,
+   "sessions": 79,
+   "score": 1439807
   },
   {
    "file": "KR-05.ovpn",
    "country": "KR",
-   "ip": "59.8.32.44",
+   "ip": "121.138.244.175",
    "isp": "",
    "proxy_flag": null,
-   "speed_mbps": 260,
-   "sessions": 63,
-   "score": 1398727
+   "speed_mbps": 94,
+   "sessions": 81,
+   "score": 1428469
   },
   {
    "file": "KR-06.ovpn",
    "country": "KR",
-   "ip": "118.42.53.222",
+   "ip": "125.243.248.19",
    "isp": "",
    "proxy_flag": null,
-   "speed_mbps": 118,
-   "sessions": 85,
-   "score": 1395294
+   "speed_mbps": 259,
+   "sessions": 63,
+   "score": 1424086
   }
  ]
 }
